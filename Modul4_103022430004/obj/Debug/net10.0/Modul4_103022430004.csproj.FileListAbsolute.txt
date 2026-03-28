@@ -1,0 +1,15 @@
+C:\Users\MSI GF63\Downloads\Modul4_103022430004\Modul4_103022430004\bin\Debug\net10.0\Modul4_103022430004.exe
+C:\Users\MSI GF63\Downloads\Modul4_103022430004\Modul4_103022430004\bin\Debug\net10.0\Modul4_103022430004.deps.json
+C:\Users\MSI GF63\Downloads\Modul4_103022430004\Modul4_103022430004\bin\Debug\net10.0\Modul4_103022430004.runtimeconfig.json
+C:\Users\MSI GF63\Downloads\Modul4_103022430004\Modul4_103022430004\bin\Debug\net10.0\Modul4_103022430004.dll
+C:\Users\MSI GF63\Downloads\Modul4_103022430004\Modul4_103022430004\bin\Debug\net10.0\Modul4_103022430004.pdb
+C:\Users\MSI GF63\Downloads\Modul4_103022430004\Modul4_103022430004\obj\Debug\net10.0\Modul4_103022430004.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MSI GF63\Downloads\Modul4_103022430004\Modul4_103022430004\obj\Debug\net10.0\Modul4_103022430004.AssemblyInfoInputs.cache
+C:\Users\MSI GF63\Downloads\Modul4_103022430004\Modul4_103022430004\obj\Debug\net10.0\Modul4_103022430004.AssemblyInfo.cs
+C:\Users\MSI GF63\Downloads\Modul4_103022430004\Modul4_103022430004\obj\Debug\net10.0\Modul4_103022430004.csproj.CoreCompileInputs.cache
+C:\Users\MSI GF63\Downloads\Modul4_103022430004\Modul4_103022430004\obj\Debug\net10.0\Modul4_103022430004.sourcelink.json
+C:\Users\MSI GF63\Downloads\Modul4_103022430004\Modul4_103022430004\obj\Debug\net10.0\Modul4_103022430004.dll
+C:\Users\MSI GF63\Downloads\Modul4_103022430004\Modul4_103022430004\obj\Debug\net10.0\refint\Modul4_103022430004.dll
+C:\Users\MSI GF63\Downloads\Modul4_103022430004\Modul4_103022430004\obj\Debug\net10.0\Modul4_103022430004.pdb
+C:\Users\MSI GF63\Downloads\Modul4_103022430004\Modul4_103022430004\obj\Debug\net10.0\Modul4_103022430004.genruntimeconfig.cache
+C:\Users\MSI GF63\Downloads\Modul4_103022430004\Modul4_103022430004\obj\Debug\net10.0\ref\Modul4_103022430004.dll
